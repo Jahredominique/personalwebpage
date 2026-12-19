@@ -34,9 +34,22 @@ body {
     text-decoration: underline;
 }
 
-.light-mode {
+body.light-mode {
     background-color: #eeeaea;
     color: rgb(0, 0, 0);
+}
+
+body.light-mode h1,
+body.light-mode h2,
+body.light-mode h3,
+body.light-mode p {
+    color: black;
+}
+
+body.light-mode article,
+body.light-mode section {
+    background-color: #ffffff;
+    color: black;
 }
 
 h1, h2, h3 {
@@ -93,4 +106,251 @@ p {
     height: 500px;
     width: 300px;
     margin-left: 15px;
+}
+
+@media screen and (max-width: 720px) {
+
+    /* Navigation menu */
+    #topmenu ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #topmenu {
+        padding: 12px;
+    }
+
+    /* Main heading */
+    h1 {
+        font-size: clamp(26px, 5vw, 36px);
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 20px;
+        padding-bottom: 15px;
+    }
+
+    h3 {
+        font-size: 16px;
+        padding-bottom: 15px;
+    }
+
+    /* Portfolio headings */
+    h3.portfolio,
+    h3.portfolio1,
+    h3.portfolio2 {
+        margin: 0 0 10px;
+        padding-top: 20px;
+        padding-bottom: 15px;
+        font-size: 18px;
+    }
+
+    /* Paragraphs */
+    p {
+        font-size: 16px;
+        line-height: 1.6;
+        padding-bottom: 15px;
+        overflow-wrap: break-word;
+    }
+
+    p.class {
+        margin: 10px 0;
+    }
+
+    /* Sections */
+    section {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    /* Images */
+    #pw,
+    .Jahred,
+    article.events img,
+    article.skills img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    #pw {
+        float: none;
+        display: block;
+        width: min(100%, 200px);
+        margin: 0 auto 20px;
+    }
+
+    /* About-me area */
+    #aboutme {
+        float: none;
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 15px;
+        border-left: none;
+    }
+
+    /* Portfolio cards */
+    article.events,
+    article.skills {
+        width: 100%;
+        max-width: 100%;
+        margin: 20px 0;
+        min-width: 0;
+    }
+
+    article.events img,
+    article.skills img {
+        display: block;
+        margin: 0 auto;
+    }
+}
+
+/* Very small phone screens */
+@media screen and (max-width: 400px) {
+
+    #topmenu ul {
+        gap: 10px;
+    }
+
+    #topmenu ul li a {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+}
+
+/* TABLETS: screens between 721px and 1024px */
+@media screen and (min-width: 721px) and (max-width: 1024px) {
+
+    /* Main website layout */
+    body {
+        width: 100%;
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    /* Navigation menu */
+    #topmenu {
+        padding: 12px 15px;
+    }
+
+    #topmenu ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    #topmenu ul li a {
+        font-size: 16px;
+    }
+
+    /* Main headings */
+    h1 {
+        font-size: 40px;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 22px;
+        padding-bottom: 25px;
+    }
+
+    h3 {
+        font-size: 18px;
+        padding-bottom: 20px;
+    }
+
+    h3.portfolio,
+    h3.portfolio1,
+    h3.portfolio2 {
+        font-size: 20px;
+        margin: 0 0 10px;
+        padding-top: 30px;
+        padding-bottom: 20px;
+    }
+
+    /* Paragraphs */
+    p {
+        font-size: 16px;
+        line-height: 1.6;
+        padding-bottom: 20px;
+        overflow-wrap: break-word;
+    }
+
+    p.class {
+        margin: 15px;
+    }
+
+    /* Content sections */
+    section {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    /* Profile image */
+    #pw {
+        float: none;
+        width: min(100%, 200px);
+        height: auto;
+        margin: 0 auto 20px;
+    }
+
+    .Jahred {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* About Me area */
+    #aboutme {
+        float: none;
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 20px;
+        border-left: none;
+    }
+
+    /* Portfolio and content cards */
+    article.events,
+    article.skills {
+        flex: 1 1 280px;
+        min-width: 0;
+        max-width: 100%;
+        margin: 25px 10px;
+        padding: 15px;
+    }
+
+    article.events img,
+    article.skills img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    article.events h5,
+    article.skills h5 {
+        font-size: 18px;
+        text-align: center;
+    }
 }
